@@ -30,7 +30,6 @@
 | 🦄 **[narwhal](https://github.com/yumingtao/narwhal)** | local-first、privacy-first 的 AI agent —— 对话、项目、上下文都留在本机 |
 | 📦 **[agent-skills](https://github.com/yumingtao/agent-skills)** | 7 个跨平台 agent skills（零依赖提示词资产），覆盖架构图生成、bug 分诊、审查对抗验证、会话回顾等 |
 | 🔄 **[agent-handoff](https://github.com/yumingtao/agent-handoff)** | 跨 agent 交接的本地黑板：latest-wins 结论链 + 反锚定审查协议，让不同厂商的 agent 接力同一件事 |
-| 🤖 **[cindy](https://github.com/yumingtao/cindy)** | 开源、开箱即用的 AI agent —— 想到，就能做到 |
 
 ## 全栈技术栈
 
